@@ -1,0 +1,12 @@
+name: astrbot_plugin_gacha
+display_name: 模拟抽卡
+desc: 模拟原神/崩坏星穹铁道的抽卡插件，抽中概率可在后台调控
+short_desc: 模拟原神/崩铁抽卡，概率后台可调
+author: 流萤
+version: 1.0.0
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - discord
+astrbot_version: ">=3.4.0"
