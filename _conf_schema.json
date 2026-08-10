@@ -1,0 +1,32 @@
+{
+  "default_pool": {
+    "type": "string",
+    "description": "默认卡池",
+    "hint": "genshin(原神) 或 hsr(崩铁)",
+    "default": "genshin"
+  },
+  "rate5": {
+    "type": "float",
+    "description": "五星基础概率",
+    "hint": "0.006 = 0.6%",
+    "default": 0.006
+  },
+  "rate4": {
+    "type": "float",
+    "description": "四星基础概率",
+    "hint": "0.051 = 5.1%",
+    "default": 0.051
+  },
+  "pity5": {
+    "type": "int",
+    "description": "五星保底抽数",
+    "hint": "默认 90 抽大保底",
+    "default": 90
+  },
+  "pity4": {
+    "type": "int",
+    "description": "四星保底抽数",
+    "hint": "默认 10 抽保底",
+    "default": 10
+  }
+}

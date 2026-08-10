@@ -23,37 +23,7 @@ POOLS = {
     },
 }
 
-# ============ 配置项（在 WebUI 插件设置里调控） ============
-CONFIG_SCHEMA = {
-    "default_pool": {
-        "type": "string",
-        "default": "genshin",
-        "description": "默认卡池：genshin(原神) 或 hsr(崩铁)",
-    },
-    "rate5": {
-        "type": "float",
-        "default": 0.006,
-        "description": "五星基础概率（0.006 = 0.6%）",
-    },
-    "rate4": {
-        "type": "float",
-        "default": 0.051,
-        "description": "四星基础概率（0.051 = 5.1%）",
-    },
-    "pity5": {
-        "type": "int",
-        "default": 90,
-        "description": "五星保底抽数",
-    },
-    "pity4": {
-        "type": "int",
-        "default": 10,
-        "description": "四星保底抽数",
-    },
-}
-
-
-@register("astrbot_plugin_gacha", "流萤", "模拟原神/崩铁抽卡，概率后台可调", "1.0.0", config_schema=CONFIG_SCHEMA)
+@register("astrbot_plugin_gacha", "流萤", "模拟原神/崩铁抽卡，概率后台可调", "1.0.0")
 class GachaPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
